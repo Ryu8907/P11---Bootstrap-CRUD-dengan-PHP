@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pengaturan Gambar pada Bootstrap</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <style>
+    body { padding: 20px 0; }
+    .demo-box { padding: 12px; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Pengaturan Gambar pada Bootstrap</h2>
+  <div class="row row-cols-1">
+    <div class="col mb-3">
+      <img src="tower.png" class="rounded" alt="Gambar rounded" style="max-width: 260px;">
+      <p>class="rounded"</p>
+    </div>
+    <div class="col mb-3">
+      <img src="tower.png" class="rounded-circle" alt="Gambar circle" width="220" height="220">
+      <p>class="rounded-circle"</p>
+    </div>
+    <div class="col mb-3">
+      <img src="tower.png" class="img-thumbnail" alt="Gambar thumbnail" width="260">
+      <p>class="img-thumbnail"</p>
+    </div>
+    <div class="col mb-3">
+      <img src="tower.png" class="img-fluid" alt="Gambar responsif" style="max-width: 500px;">
+      <p>class="img-fluid"</p>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
